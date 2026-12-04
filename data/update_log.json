@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-03 18:26 KST",
+    "checked_at": "2026-12-05 01:24 KST",
     "corp_code": "00126955",
     "reports_total": 17,
     "new_reports": [],
@@ -14,7 +14,7 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-03 18:26 KST",
+    "checked_at": "2026-12-05 01:24 KST",
     "rows": 956,
     "last_date": "2026-12-03",
     "last_close": 1261000,
