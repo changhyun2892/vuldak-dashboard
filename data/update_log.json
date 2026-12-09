@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:46 KST",
+    "checked_at": "2026-12-10 07:45 KST",
     "corp_code": "00126955",
     "reports_total": 17,
     "new_reports": [],
@@ -14,10 +14,10 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:46 KST",
-    "rows": 958,
-    "last_date": "2026-12-07",
-    "last_close": 1256000,
+    "checked_at": "2026-12-10 07:45 KST",
+    "rows": 960,
+    "last_date": "2026-12-09",
+    "last_close": 1238000,
     "source": "Yahoo Finance 003230.KS 일봉"
   }
 }
